@@ -948,6 +948,45 @@ html[data-theme="dark"] .swal2-popup.floral-alert .swal2-actions .floral-alert-c
         min-width: 0 !important;
     }
 }
+
+/* Keep the full header controls on a second row on narrow phones. */
+@media (max-width: 620px) {
+    .site-header {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 44px;
+        grid-template-rows: 42px 44px;
+        height: auto;
+        min-height: 0;
+        padding: 8px 16px;
+        gap: 6px 10px;
+    }
+    .brand { grid-column: 1; grid-row: 1; min-width: 0; overflow: hidden; }
+    .brand-name { white-space: nowrap; }
+    .mobile-menu-button {
+        grid-column: 2;
+        grid-row: 1;
+        order: initial;
+        width: 44px;
+        height: 42px;
+        min-width: 44px;
+        min-height: 42px;
+        align-items: center;
+        border: 1px solid var(--line);
+    }
+    .header-actions {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        width: 100%;
+        margin: 0;
+        justify-content: space-around;
+        gap: 4px;
+    }
+    .main-nav { top: 100%; }
+    .theme-toggle { min-width: 44px; min-height: 40px; }
+    .theme-label { display: none; }
+    .account-shortcut, .wishlist-shortcut, .cart-shortcut, .header-login { min-width: 42px; min-height: 40px; justify-content: center; }
+    .header-login { padding: 7px 9px; }
+}
 @media (prefers-reduced-motion: reduce) {
     .swal2-popup.floral-alert .swal2-actions button {
         transition: none !important;

@@ -19,7 +19,7 @@ header('Content-Type: text/html; charset=UTF-8');
             if (themeColor && theme === "dark") themeColor.setAttribute("content", "#18251e");
         }());
     </script>
-    <link rel="stylesheet" href="assets/css/styles.css?v=admin-account-cleanup-20261128-v1">
+    <link rel="stylesheet" href="assets/css/styles.css?v=mobile-header-layout-20261129-v1">
 </head>
 <body>
     <div class="announcement">Fresh bunches, delivered around Metro Manila <span>&#10047;</span></div>
