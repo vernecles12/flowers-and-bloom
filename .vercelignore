@@ -1,3 +1,5 @@
 /index.php
 /api.php
 /storage/shop.json
+/storage/sessions/
+/storage/product-images/

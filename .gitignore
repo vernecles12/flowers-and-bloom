@@ -1,4 +1,6 @@
 /storage/shop.json
+/storage/sessions/
+/storage/product-images/
 .env
 .env.*
 !.env.example
